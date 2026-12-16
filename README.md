@@ -114,7 +114,3 @@ database-management-project/
 ## Porting to MySQL / PostgreSQL
 
 The DDL is standard apart from SQLite specifics (`WITHOUT ROWID`, `INTEGER PRIMARY KEY`, the trigger syntax). The report queries use only CTEs and window functions, which MySQL 8+ and PostgreSQL support.
-
-## License
-
-MIT
